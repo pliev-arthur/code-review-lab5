@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.16.1" xml:lang="en-US">
+  <compounddef id="namespaceru_1_1pliev" kind="namespace" language="Java">
+    <compoundname>ru::pliev</compoundname>
+    <innerclass refid="classru_1_1pliev_1_1_binary_tree_node" prot="public">ru::pliev::BinaryTreeNode</innerclass>
+    <innerclass refid="classru_1_1pliev_1_1_lab3" prot="public">ru::pliev::Lab3</innerclass>
+    <innerclass refid="classru_1_1pliev_1_1_name" prot="public">ru::pliev::Name</innerclass>
+    <innerclass refid="classru_1_1pliev_1_1_time" prot="public">ru::pliev::Time</innerclass>
+    <innernamespace refid="namespaceru_1_1pliev_1_1birds">ru::pliev::birds</innernamespace>
+    <innernamespace refid="namespaceru_1_1pliev_1_1department_and_empoyee">ru::pliev::departmentAndEmpoyee</innernamespace>
+    <innernamespace refid="namespaceru_1_1pliev_1_1main">ru::pliev::main</innernamespace>
+    <innernamespace refid="namespaceru_1_1pliev_1_1points">ru::pliev::points</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="ru/pliev/BinaryTreeNode.java" line="178" column="15"/>
+  </compounddef>
+</doxygen>

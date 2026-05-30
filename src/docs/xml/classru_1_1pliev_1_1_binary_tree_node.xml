@@ -1,0 +1,356 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.16.1" xml:lang="en-US">
+  <compounddef id="classru_1_1pliev_1_1_binary_tree_node" kind="class" language="Java" prot="public">
+    <compoundname>ru::pliev::BinaryTreeNode</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classru_1_1pliev_1_1_binary_tree_node_1a50f1f402496b33996ec9ef8d10c5debf" prot="private" static="no" mutable="no">
+        <type>Integer</type>
+        <definition>Integer ru.pliev.BinaryTreeNode.value</definition>
+        <argsstring></argsstring>
+        <name>value</name>
+        <qualifiedname>ru.pliev.BinaryTreeNode.value</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/BinaryTreeNode.java" line="190" column="21" bodyfile="ru/pliev/BinaryTreeNode.java" bodystart="190" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classru_1_1pliev_1_1_binary_tree_node_1a5e96146f28a2c3dc674ed313ce1fd8a3" prot="private" static="no" mutable="no">
+        <type>BinaryTreeNode</type>
+        <definition>BinaryTreeNode ru.pliev.BinaryTreeNode.parent</definition>
+        <argsstring></argsstring>
+        <name>parent</name>
+        <qualifiedname>ru.pliev.BinaryTreeNode.parent</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/BinaryTreeNode.java" line="191" column="28" bodyfile="ru/pliev/BinaryTreeNode.java" bodystart="191" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classru_1_1pliev_1_1_binary_tree_node_1a58724b431b4479c54af55e8fb9813af0" prot="private" static="no" mutable="no">
+        <type>BinaryTreeNode</type>
+        <definition>BinaryTreeNode ru.pliev.BinaryTreeNode.leftChild</definition>
+        <argsstring></argsstring>
+        <name>leftChild</name>
+        <qualifiedname>ru.pliev.BinaryTreeNode.leftChild</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/BinaryTreeNode.java" line="192" column="28" bodyfile="ru/pliev/BinaryTreeNode.java" bodystart="192" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classru_1_1pliev_1_1_binary_tree_node_1ad63a52eace2a17624ef376496310a78c" prot="private" static="no" mutable="no">
+        <type>BinaryTreeNode</type>
+        <definition>BinaryTreeNode ru.pliev.BinaryTreeNode.rightChild</definition>
+        <argsstring></argsstring>
+        <name>rightChild</name>
+        <qualifiedname>ru.pliev.BinaryTreeNode.rightChild</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/BinaryTreeNode.java" line="193" column="28" bodyfile="ru/pliev/BinaryTreeNode.java" bodystart="193" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classru_1_1pliev_1_1_binary_tree_node_1a825f715241235584bfc133a1246bda8c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>ru.pliev.BinaryTreeNode.BinaryTreeNode</definition>
+        <argsstring>()</argsstring>
+        <name>BinaryTreeNode</name>
+        <qualifiedname>ru.pliev.BinaryTreeNode.BinaryTreeNode</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/BinaryTreeNode.java" line="195" column="12" bodyfile="ru/pliev/BinaryTreeNode.java" bodystart="195" bodyend="200"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_binary_tree_node_1a7ef8f2bc91dcbd80966754d99a13c919" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>Integer</type>
+        <definition>Integer ru.pliev.BinaryTreeNode.getValue</definition>
+        <argsstring>()</argsstring>
+        <name>getValue</name>
+        <qualifiedname>ru.pliev.BinaryTreeNode.getValue</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/BinaryTreeNode.java" line="202" column="20" bodyfile="ru/pliev/BinaryTreeNode.java" bodystart="202" bodyend="204"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_binary_tree_node_1a9ca8cfa535970a117742877cffbf95e3" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ru.pliev.BinaryTreeNode.setValue</definition>
+        <argsstring>(Integer value)</argsstring>
+        <name>setValue</name>
+        <qualifiedname>ru.pliev.BinaryTreeNode.setValue</qualifiedname>
+        <param>
+          <type>Integer</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/BinaryTreeNode.java" line="206" column="17" bodyfile="ru/pliev/BinaryTreeNode.java" bodystart="206" bodyend="208"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_binary_tree_node_1a02b60cb05ea8508c8c082010e0c925ff" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>BinaryTreeNode</type>
+        <definition>BinaryTreeNode ru.pliev.BinaryTreeNode.getParent</definition>
+        <argsstring>()</argsstring>
+        <name>getParent</name>
+        <qualifiedname>ru.pliev.BinaryTreeNode.getParent</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/BinaryTreeNode.java" line="210" column="27" bodyfile="ru/pliev/BinaryTreeNode.java" bodystart="210" bodyend="212"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_binary_tree_node_1ae02d4f3f34b9ae04cd4a8760842a2dc9" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ru.pliev.BinaryTreeNode.setParent</definition>
+        <argsstring>(BinaryTreeNode parent)</argsstring>
+        <name>setParent</name>
+        <qualifiedname>ru.pliev.BinaryTreeNode.setParent</qualifiedname>
+        <param>
+          <type>BinaryTreeNode</type>
+          <declname>parent</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/BinaryTreeNode.java" line="214" column="17" bodyfile="ru/pliev/BinaryTreeNode.java" bodystart="214" bodyend="216"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_binary_tree_node_1a76ba6e95b4cb0426e53d8245b3c307b8" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>BinaryTreeNode</type>
+        <definition>BinaryTreeNode ru.pliev.BinaryTreeNode.getLeftChild</definition>
+        <argsstring>()</argsstring>
+        <name>getLeftChild</name>
+        <qualifiedname>ru.pliev.BinaryTreeNode.getLeftChild</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/BinaryTreeNode.java" line="218" column="27" bodyfile="ru/pliev/BinaryTreeNode.java" bodystart="218" bodyend="220"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_binary_tree_node_1a207296aa4231329a971ec037264b3ce3" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ru.pliev.BinaryTreeNode.setLeftChild</definition>
+        <argsstring>(BinaryTreeNode leftChild)</argsstring>
+        <name>setLeftChild</name>
+        <qualifiedname>ru.pliev.BinaryTreeNode.setLeftChild</qualifiedname>
+        <param>
+          <type>BinaryTreeNode</type>
+          <declname>leftChild</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/BinaryTreeNode.java" line="222" column="17" bodyfile="ru/pliev/BinaryTreeNode.java" bodystart="222" bodyend="224"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_binary_tree_node_1aa1233209d6a535de1da7742f2c60532f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>BinaryTreeNode</type>
+        <definition>BinaryTreeNode ru.pliev.BinaryTreeNode.getRightChild</definition>
+        <argsstring>()</argsstring>
+        <name>getRightChild</name>
+        <qualifiedname>ru.pliev.BinaryTreeNode.getRightChild</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/BinaryTreeNode.java" line="226" column="27" bodyfile="ru/pliev/BinaryTreeNode.java" bodystart="226" bodyend="228"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_binary_tree_node_1adbb38e9d6bf2d2d8426f657be81a6eb9" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ru.pliev.BinaryTreeNode.setRightChild</definition>
+        <argsstring>(BinaryTreeNode rightChild)</argsstring>
+        <name>setRightChild</name>
+        <qualifiedname>ru.pliev.BinaryTreeNode.setRightChild</qualifiedname>
+        <param>
+          <type>BinaryTreeNode</type>
+          <declname>rightChild</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/BinaryTreeNode.java" line="230" column="17" bodyfile="ru/pliev/BinaryTreeNode.java" bodystart="230" bodyend="232"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_binary_tree_node_1afe85091b12327230983c076cd156b6d7" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ru.pliev.BinaryTreeNode.addNode</definition>
+        <argsstring>(int value)</argsstring>
+        <name>addNode</name>
+        <qualifiedname>ru.pliev.BinaryTreeNode.addNode</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/BinaryTreeNode.java" line="234" column="17" bodyfile="ru/pliev/BinaryTreeNode.java" bodystart="234" bodyend="252"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_binary_tree_node_1ae3dd0f118ae7763a8e50c62aaf57b283" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ru.pliev.BinaryTreeNode.deleteNode</definition>
+        <argsstring>(int value)</argsstring>
+        <name>deleteNode</name>
+        <qualifiedname>ru.pliev.BinaryTreeNode.deleteNode</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/BinaryTreeNode.java" line="254" column="17" bodyfile="ru/pliev/BinaryTreeNode.java" bodystart="254" bodyend="324"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_binary_tree_node_1ae76792e586799482d01d371bac302da0" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String ru.pliev.BinaryTreeNode.searchAndShow</definition>
+        <argsstring>(int value)</argsstring>
+        <name>searchAndShow</name>
+        <qualifiedname>ru.pliev.BinaryTreeNode.searchAndShow</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/BinaryTreeNode.java" line="343" column="19" bodyfile="ru/pliev/BinaryTreeNode.java" bodystart="343" bodyend="354"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_binary_tree_node_1a433c28ecb5b5139a5193b0a9ea967a3e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String ru.pliev.BinaryTreeNode.allKids</definition>
+        <argsstring>()</argsstring>
+        <name>allKids</name>
+        <qualifiedname>ru.pliev.BinaryTreeNode.allKids</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/BinaryTreeNode.java" line="369" column="19" bodyfile="ru/pliev/BinaryTreeNode.java" bodystart="369" bodyend="382"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_binary_tree_node_1a34b1af0991d5d4173ae81255f749d7b6" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String ru.pliev.BinaryTreeNode.toString</definition>
+        <argsstring>()</argsstring>
+        <name>toString</name>
+        <qualifiedname>ru.pliev.BinaryTreeNode.toString</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/BinaryTreeNode.java" line="385" column="19" bodyfile="ru/pliev/BinaryTreeNode.java" bodystart="385" bodyend="450"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classru_1_1pliev_1_1_binary_tree_node_1a2995b139c2918aa10a5d0c4930e1a286" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ru.pliev.BinaryTreeNode.replaceNode</definition>
+        <argsstring>(BinaryTreeNode node)</argsstring>
+        <name>replaceNode</name>
+        <qualifiedname>ru.pliev.BinaryTreeNode.replaceNode</qualifiedname>
+        <param>
+          <type>BinaryTreeNode</type>
+          <declname>node</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/BinaryTreeNode.java" line="326" column="18" bodyfile="ru/pliev/BinaryTreeNode.java" bodystart="326" bodyend="341"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_binary_tree_node_1a844f5206d395059af75ebcb3de59c06f" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ru.pliev.BinaryTreeNode.collectAllNodes</definition>
+        <argsstring>(ArrayList&lt; BinaryTreeNode &gt; resultArray)</argsstring>
+        <name>collectAllNodes</name>
+        <qualifiedname>ru.pliev.BinaryTreeNode.collectAllNodes</qualifiedname>
+        <param>
+          <type>ArrayList&lt; BinaryTreeNode &gt;</type>
+          <declname>resultArray</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/BinaryTreeNode.java" line="356" column="18" bodyfile="ru/pliev/BinaryTreeNode.java" bodystart="356" bodyend="367"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Реализация бинарного дерева поиска (BST). Каждый узел содержит целочисленное значение и ссылки на левого/правого потомка и родителя. Пустой узел обозначается значением <javadoccode>value == null</javadoccode>. </para>
+    </detaileddescription>
+    <location file="ru/pliev/BinaryTreeNode.java" line="188" column="7" bodyfile="ru/pliev/BinaryTreeNode.java" bodystart="188" bodyend="451"/>
+    <listofallmembers>
+      <member refid="classru_1_1pliev_1_1_binary_tree_node_1afe85091b12327230983c076cd156b6d7" prot="public" virt="non-virtual"><scope>ru::pliev::BinaryTreeNode</scope><name>addNode</name></member>
+      <member refid="classru_1_1pliev_1_1_binary_tree_node_1a433c28ecb5b5139a5193b0a9ea967a3e" prot="public" virt="non-virtual"><scope>ru::pliev::BinaryTreeNode</scope><name>allKids</name></member>
+      <member refid="classru_1_1pliev_1_1_binary_tree_node_1a825f715241235584bfc133a1246bda8c" prot="public" virt="non-virtual"><scope>ru::pliev::BinaryTreeNode</scope><name>BinaryTreeNode</name></member>
+      <member refid="classru_1_1pliev_1_1_binary_tree_node_1a844f5206d395059af75ebcb3de59c06f" prot="private" virt="non-virtual"><scope>ru::pliev::BinaryTreeNode</scope><name>collectAllNodes</name></member>
+      <member refid="classru_1_1pliev_1_1_binary_tree_node_1ae3dd0f118ae7763a8e50c62aaf57b283" prot="public" virt="non-virtual"><scope>ru::pliev::BinaryTreeNode</scope><name>deleteNode</name></member>
+      <member refid="classru_1_1pliev_1_1_binary_tree_node_1a76ba6e95b4cb0426e53d8245b3c307b8" prot="public" virt="non-virtual"><scope>ru::pliev::BinaryTreeNode</scope><name>getLeftChild</name></member>
+      <member refid="classru_1_1pliev_1_1_binary_tree_node_1a02b60cb05ea8508c8c082010e0c925ff" prot="public" virt="non-virtual"><scope>ru::pliev::BinaryTreeNode</scope><name>getParent</name></member>
+      <member refid="classru_1_1pliev_1_1_binary_tree_node_1aa1233209d6a535de1da7742f2c60532f" prot="public" virt="non-virtual"><scope>ru::pliev::BinaryTreeNode</scope><name>getRightChild</name></member>
+      <member refid="classru_1_1pliev_1_1_binary_tree_node_1a7ef8f2bc91dcbd80966754d99a13c919" prot="public" virt="non-virtual"><scope>ru::pliev::BinaryTreeNode</scope><name>getValue</name></member>
+      <member refid="classru_1_1pliev_1_1_binary_tree_node_1a58724b431b4479c54af55e8fb9813af0" prot="private" virt="non-virtual"><scope>ru::pliev::BinaryTreeNode</scope><name>leftChild</name></member>
+      <member refid="classru_1_1pliev_1_1_binary_tree_node_1a5e96146f28a2c3dc674ed313ce1fd8a3" prot="private" virt="non-virtual"><scope>ru::pliev::BinaryTreeNode</scope><name>parent</name></member>
+      <member refid="classru_1_1pliev_1_1_binary_tree_node_1a2995b139c2918aa10a5d0c4930e1a286" prot="private" virt="non-virtual"><scope>ru::pliev::BinaryTreeNode</scope><name>replaceNode</name></member>
+      <member refid="classru_1_1pliev_1_1_binary_tree_node_1ad63a52eace2a17624ef376496310a78c" prot="private" virt="non-virtual"><scope>ru::pliev::BinaryTreeNode</scope><name>rightChild</name></member>
+      <member refid="classru_1_1pliev_1_1_binary_tree_node_1ae76792e586799482d01d371bac302da0" prot="public" virt="non-virtual"><scope>ru::pliev::BinaryTreeNode</scope><name>searchAndShow</name></member>
+      <member refid="classru_1_1pliev_1_1_binary_tree_node_1a207296aa4231329a971ec037264b3ce3" prot="public" virt="non-virtual"><scope>ru::pliev::BinaryTreeNode</scope><name>setLeftChild</name></member>
+      <member refid="classru_1_1pliev_1_1_binary_tree_node_1ae02d4f3f34b9ae04cd4a8760842a2dc9" prot="public" virt="non-virtual"><scope>ru::pliev::BinaryTreeNode</scope><name>setParent</name></member>
+      <member refid="classru_1_1pliev_1_1_binary_tree_node_1adbb38e9d6bf2d2d8426f657be81a6eb9" prot="public" virt="non-virtual"><scope>ru::pliev::BinaryTreeNode</scope><name>setRightChild</name></member>
+      <member refid="classru_1_1pliev_1_1_binary_tree_node_1a9ca8cfa535970a117742877cffbf95e3" prot="public" virt="non-virtual"><scope>ru::pliev::BinaryTreeNode</scope><name>setValue</name></member>
+      <member refid="classru_1_1pliev_1_1_binary_tree_node_1a34b1af0991d5d4173ae81255f749d7b6" prot="public" virt="non-virtual"><scope>ru::pliev::BinaryTreeNode</scope><name>toString</name></member>
+      <member refid="classru_1_1pliev_1_1_binary_tree_node_1a50f1f402496b33996ec9ef8d10c5debf" prot="private" virt="non-virtual"><scope>ru::pliev::BinaryTreeNode</scope><name>value</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,204 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.16.1" xml:lang="en-US">
+  <compounddef id="classru_1_1pliev_1_1points_1_1_point2_d" kind="class" language="Java" prot="public">
+    <compoundname>ru::pliev::points::Point2D</compoundname>
+    <derivedcompoundref refid="classru_1_1pliev_1_1points_1_1_point3_d" prot="public" virt="non-virtual">ru.pliev.points.Point3D</derivedcompoundref>
+    <sectiondef kind="protected-attrib">
+      <memberdef kind="variable" id="classru_1_1pliev_1_1points_1_1_point2_d_1a9bbb01e16ddf210ff73abe189ac3792f" prot="protected" static="no" mutable="no">
+        <type>double</type>
+        <definition>double ru.pliev.points.Point2D.x</definition>
+        <argsstring></argsstring>
+        <name>x</name>
+        <qualifiedname>ru.pliev.points.Point2D.x</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/points/Point2D.java" line="11" column="22" bodyfile="ru/pliev/points/Point2D.java" bodystart="11" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classru_1_1pliev_1_1points_1_1_point2_d_1a6dac89e1ce51fe62d873e86817f6cdbc" prot="protected" static="no" mutable="no">
+        <type>double</type>
+        <definition>double ru.pliev.points.Point2D.y</definition>
+        <argsstring></argsstring>
+        <name>y</name>
+        <qualifiedname>ru.pliev.points.Point2D.y</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/points/Point2D.java" line="12" column="22" bodyfile="ru/pliev/points/Point2D.java" bodystart="12" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classru_1_1pliev_1_1points_1_1_point2_d_1aa8d63f1ee36d23918d67ac5cdc747bb7" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>ru.pliev.points.Point2D.Point2D</definition>
+        <argsstring>(double x, double y)</argsstring>
+        <name>Point2D</name>
+        <qualifiedname>ru.pliev.points.Point2D.Point2D</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>double</type>
+          <declname>y</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/points/Point2D.java" line="14" column="12" bodyfile="ru/pliev/points/Point2D.java" bodystart="14" bodyend="17"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1points_1_1_point2_d_1ab9d359ee869e17fb50a33865a3c8155c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>double</type>
+        <definition>double ru.pliev.points.Point2D.getX</definition>
+        <argsstring>()</argsstring>
+        <name>getX</name>
+        <qualifiedname>ru.pliev.points.Point2D.getX</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/points/Point2D.java" line="19" column="19" bodyfile="ru/pliev/points/Point2D.java" bodystart="19" bodyend="21"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1points_1_1_point2_d_1a423c4eb290174631926283f71ff14dd3" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ru.pliev.points.Point2D.setX</definition>
+        <argsstring>(double x)</argsstring>
+        <name>setX</name>
+        <qualifiedname>ru.pliev.points.Point2D.setX</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>x</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/points/Point2D.java" line="23" column="17" bodyfile="ru/pliev/points/Point2D.java" bodystart="23" bodyend="25"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1points_1_1_point2_d_1a9c7edca92fcf86dc7641de35251d5d4a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>double</type>
+        <definition>double ru.pliev.points.Point2D.getY</definition>
+        <argsstring>()</argsstring>
+        <name>getY</name>
+        <qualifiedname>ru.pliev.points.Point2D.getY</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/points/Point2D.java" line="27" column="19" bodyfile="ru/pliev/points/Point2D.java" bodystart="27" bodyend="29"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1points_1_1_point2_d_1ac7628c5e9ca39ae04ae6ed66ae98a516" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ru.pliev.points.Point2D.setY</definition>
+        <argsstring>(double y)</argsstring>
+        <name>setY</name>
+        <qualifiedname>ru.pliev.points.Point2D.setY</qualifiedname>
+        <param>
+          <type>double</type>
+          <declname>y</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/points/Point2D.java" line="31" column="17" bodyfile="ru/pliev/points/Point2D.java" bodystart="31" bodyend="33"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1points_1_1_point2_d_1ad633068e67316f2a04a6bee5cf7086a0" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>boolean</type>
+        <definition>boolean ru.pliev.points.Point2D.equals</definition>
+        <argsstring>(Object o)</argsstring>
+        <name>equals</name>
+        <qualifiedname>ru.pliev.points.Point2D.equals</qualifiedname>
+        <reimplementedby refid="classru_1_1pliev_1_1points_1_1_point3_d_1a06b220926e9950bd5b101e651878a492">equals</reimplementedby>
+        <param>
+          <type>Object</type>
+          <declname>o</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/points/Point2D.java" line="36" column="20" bodyfile="ru/pliev/points/Point2D.java" bodystart="36" bodyend="45"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1points_1_1_point2_d_1aba9abf2db1a71d53d9f3dfa22a487909" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>int ru.pliev.points.Point2D.hashCode</definition>
+        <argsstring>()</argsstring>
+        <name>hashCode</name>
+        <qualifiedname>ru.pliev.points.Point2D.hashCode</qualifiedname>
+        <reimplementedby refid="classru_1_1pliev_1_1points_1_1_point3_d_1ae85ecae047abe02a49aec95aa224be5b">hashCode</reimplementedby>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/points/Point2D.java" line="48" column="16" bodyfile="ru/pliev/points/Point2D.java" bodystart="48" bodyend="50"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1points_1_1_point2_d_1aff5e66663c984c2735c691c001aff282" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String ru.pliev.points.Point2D.toString</definition>
+        <argsstring>()</argsstring>
+        <name>toString</name>
+        <qualifiedname>ru.pliev.points.Point2D.toString</qualifiedname>
+        <reimplementedby refid="classru_1_1pliev_1_1points_1_1_point3_d_1a5af7b7d82624d8cef17916144430bdb3">toString</reimplementedby>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/points/Point2D.java" line="53" column="19" bodyfile="ru/pliev/points/Point2D.java" bodystart="53" bodyend="64"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Представляет точку в двумерном пространстве с координатами x и y. Поддерживает сравнение через <javadoccode>equals</javadoccode> и <javadoccode>hashCode</javadoccode>. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>ru.pliev.points.Point2D</label>
+        <link refid="classru_1_1pliev_1_1points_1_1_point2_d"/>
+      </node>
+      <node id="2">
+        <label>ru.pliev.points.Point3D</label>
+        <link refid="classru_1_1pliev_1_1points_1_1_point3_d"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <location file="ru/pliev/points/Point2D.java" line="9" column="7" bodyfile="ru/pliev/points/Point2D.java" bodystart="9" bodyend="65"/>
+    <listofallmembers>
+      <member refid="classru_1_1pliev_1_1points_1_1_point2_d_1ad633068e67316f2a04a6bee5cf7086a0" prot="public" virt="non-virtual"><scope>ru::pliev::points::Point2D</scope><name>equals</name></member>
+      <member refid="classru_1_1pliev_1_1points_1_1_point2_d_1ab9d359ee869e17fb50a33865a3c8155c" prot="public" virt="non-virtual"><scope>ru::pliev::points::Point2D</scope><name>getX</name></member>
+      <member refid="classru_1_1pliev_1_1points_1_1_point2_d_1a9c7edca92fcf86dc7641de35251d5d4a" prot="public" virt="non-virtual"><scope>ru::pliev::points::Point2D</scope><name>getY</name></member>
+      <member refid="classru_1_1pliev_1_1points_1_1_point2_d_1aba9abf2db1a71d53d9f3dfa22a487909" prot="public" virt="non-virtual"><scope>ru::pliev::points::Point2D</scope><name>hashCode</name></member>
+      <member refid="classru_1_1pliev_1_1points_1_1_point2_d_1aa8d63f1ee36d23918d67ac5cdc747bb7" prot="public" virt="non-virtual"><scope>ru::pliev::points::Point2D</scope><name>Point2D</name></member>
+      <member refid="classru_1_1pliev_1_1points_1_1_point2_d_1a423c4eb290174631926283f71ff14dd3" prot="public" virt="non-virtual"><scope>ru::pliev::points::Point2D</scope><name>setX</name></member>
+      <member refid="classru_1_1pliev_1_1points_1_1_point2_d_1ac7628c5e9ca39ae04ae6ed66ae98a516" prot="public" virt="non-virtual"><scope>ru::pliev::points::Point2D</scope><name>setY</name></member>
+      <member refid="classru_1_1pliev_1_1points_1_1_point2_d_1aff5e66663c984c2735c691c001aff282" prot="public" virt="non-virtual"><scope>ru::pliev::points::Point2D</scope><name>toString</name></member>
+      <member refid="classru_1_1pliev_1_1points_1_1_point2_d_1a9bbb01e16ddf210ff73abe189ac3792f" prot="protected" virt="non-virtual"><scope>ru::pliev::points::Point2D</scope><name>x</name></member>
+      <member refid="classru_1_1pliev_1_1points_1_1_point2_d_1a6dac89e1ce51fe62d873e86817f6cdbc" prot="protected" virt="non-virtual"><scope>ru::pliev::points::Point2D</scope><name>y</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

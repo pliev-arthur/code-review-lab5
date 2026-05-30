@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.16.1" xml:lang="en-US">
+  <compounddef id="namespaceru_1_1pliev_1_1main" kind="namespace" language="Java">
+    <compoundname>ru::pliev::main</compoundname>
+    <innerclass refid="classru_1_1pliev_1_1main_1_1_all_creatures_singing" prot="public">ru::pliev::main::AllCreaturesSinging</innerclass>
+    <innerclass refid="classru_1_1pliev_1_1main_1_1_main" prot="public">ru::pliev::main::Main</innerclass>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="ru/pliev/main/AllCreaturesSinging.java" line="22" column="15"/>
+  </compounddef>
+</doxygen>

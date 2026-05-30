@@ -1,0 +1,133 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.16.1" xml:lang="en-US">
+  <compounddef id="classru_1_1pliev_1_1birds_1_1_xD0_xA1uckoo" kind="class" language="Java" prot="public">
+    <compoundname>ru::pliev::birds::Сuckoo</compoundname>
+    <basecompoundref refid="classru_1_1pliev_1_1birds_1_1_bird" prot="public" virt="non-virtual">ru.pliev.birds.Bird</basecompoundref>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="classru_1_1pliev_1_1birds_1_1_xD0_xA1uckoo_1a5cc2ceb324185fe244487a766b0ad589" prot="private" static="yes" mutable="no">
+        <type>final Random</type>
+        <definition>final Random ru.pliev.birds.Сuckoo.RANDOM</definition>
+        <argsstring></argsstring>
+        <name>RANDOM</name>
+        <qualifiedname>ru.pliev.birds.Сuckoo.RANDOM</qualifiedname>
+        <initializer>= new Random()</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/birds/Сuckoo.java" line="42" column="33" bodyfile="ru/pliev/birds/Сuckoo.java" bodystart="42" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classru_1_1pliev_1_1birds_1_1_xD0_xA1uckoo_1a9f7ac8a0016fd4f90bb097c9e6f0a9d3" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>ru.pliev.birds.Сuckoo.Сuckoo</definition>
+        <argsstring>()</argsstring>
+        <name>Сuckoo</name>
+        <qualifiedname>ru.pliev.birds.Сuckoo.Сuckoo</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/birds/Сuckoo.java" line="44" column="12" bodyfile="ru/pliev/birds/Сuckoo.java" bodystart="44" bodyend="46"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1birds_1_1_xD0_xA1uckoo_1adb6ce8e35ec8fb3b40ba4ee50f3512cd" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String ru.pliev.birds.Сuckoo.getSound</definition>
+        <argsstring>()</argsstring>
+        <name>getSound</name>
+        <qualifiedname>ru.pliev.birds.Сuckoo.getSound</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/birds/Сuckoo.java" line="48" column="19" bodyfile="ru/pliev/birds/Сuckoo.java" bodystart="48" bodyend="50"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1birds_1_1_xD0_xA1uckoo_1a65eecbac937f6ae49feef21e1666c88b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ru.pliev.birds.Сuckoo.sing</definition>
+        <argsstring>()</argsstring>
+        <name>sing</name>
+        <qualifiedname>ru.pliev.birds.Сuckoo.sing</qualifiedname>
+        <reimplements refid="classru_1_1pliev_1_1birds_1_1_bird_1a11efb3def7ceb47705e893debbdf959e">sing</reimplements>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/birds/Сuckoo.java" line="53" column="17" bodyfile="ru/pliev/birds/Сuckoo.java" bodystart="53" bodyend="58"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1birds_1_1_xD0_xA1uckoo_1ac316454f2401fbd3f3ace5ca9799ad17" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String ru.pliev.birds.Сuckoo.toString</definition>
+        <argsstring>()</argsstring>
+        <name>toString</name>
+        <qualifiedname>ru.pliev.birds.Сuckoo.toString</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/birds/Сuckoo.java" line="61" column="19" bodyfile="ru/pliev/birds/Сuckoo.java" bodystart="61" bodyend="63"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Кукушка. Издаёт звук &quot;ку-ку&quot; случайное количество раз (от 1 до 10). </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>ru.pliev.birds.Сuckoo</label>
+        <link refid="classru_1_1pliev_1_1birds_1_1_xD0_xA1uckoo"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>ru.pliev.birds.Bird</label>
+        <link refid="classru_1_1pliev_1_1birds_1_1_bird"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>ru.pliev.birds.Singable</label>
+        <link refid="interfaceru_1_1pliev_1_1birds_1_1_singable"/>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>ru.pliev.birds.Сuckoo</label>
+        <link refid="classru_1_1pliev_1_1birds_1_1_xD0_xA1uckoo"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>ru.pliev.birds.Bird</label>
+        <link refid="classru_1_1pliev_1_1birds_1_1_bird"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>ru.pliev.birds.Singable</label>
+        <link refid="interfaceru_1_1pliev_1_1birds_1_1_singable"/>
+      </node>
+    </collaborationgraph>
+    <location file="ru/pliev/birds/Сuckoo.java" line="40" column="7" bodyfile="ru/pliev/birds/Сuckoo.java" bodystart="40" bodyend="64"/>
+    <listofallmembers>
+      <member refid="classru_1_1pliev_1_1birds_1_1_xD0_xA1uckoo_1a9f7ac8a0016fd4f90bb097c9e6f0a9d3" prot="public" virt="non-virtual"><scope>ru::pliev::birds::Сuckoo</scope><name>Сuckoo</name></member>
+      <member refid="classru_1_1pliev_1_1birds_1_1_xD0_xA1uckoo_1adb6ce8e35ec8fb3b40ba4ee50f3512cd" prot="public" virt="non-virtual"><scope>ru::pliev::birds::Сuckoo</scope><name>getSound</name></member>
+      <member refid="classru_1_1pliev_1_1birds_1_1_xD0_xA1uckoo_1a5cc2ceb324185fe244487a766b0ad589" prot="private" virt="non-virtual"><scope>ru::pliev::birds::Сuckoo</scope><name>RANDOM</name></member>
+      <member refid="classru_1_1pliev_1_1birds_1_1_xD0_xA1uckoo_1a65eecbac937f6ae49feef21e1666c88b" prot="public" virt="non-virtual"><scope>ru::pliev::birds::Сuckoo</scope><name>sing</name></member>
+      <member refid="classru_1_1pliev_1_1birds_1_1_bird_1a690a91665e85fb1c902ffc0746e5951b" prot="protected" virt="non-virtual"><scope>ru::pliev::birds::Сuckoo</scope><name>sound</name></member>
+      <member refid="classru_1_1pliev_1_1birds_1_1_xD0_xA1uckoo_1ac316454f2401fbd3f3ace5ca9799ad17" prot="public" virt="non-virtual"><scope>ru::pliev::birds::Сuckoo</scope><name>toString</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

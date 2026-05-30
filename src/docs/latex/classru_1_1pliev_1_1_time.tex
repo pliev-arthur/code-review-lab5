@@ -1,0 +1,57 @@
+\doxysection{ru.\+pliev.\+Time Class Reference}
+\hypertarget{classru_1_1pliev_1_1_time}{}\label{classru_1_1pliev_1_1_time}\index{ru.pliev.Time@{ru.pliev.Time}}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{classru_1_1pliev_1_1_time_af868021ea518e4f316cb552792d57d27}{Time}} (int seconds)
+\item 
+\doxymbox{\hyperlink{classru_1_1pliev_1_1_time_afae672e02744c912b42b0de894de9563}{Time}} (int hours, int minutes, int seconds)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Представляет время в пределах одних суток (от 00:\+00:\+00 до 23:\+59:\+59). Значение хранится в секундах; при превышении 24 часов автоматически зацикливается (mod 86400). 
+
+\label{doc-constructors}
+\Hypertarget{classru_1_1pliev_1_1_time_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classru_1_1pliev_1_1_time_af868021ea518e4f316cb552792d57d27}\index{ru.pliev.Time@{ru.pliev.Time}!Time@{Time}}
+\index{Time@{Time}!ru.pliev.Time@{ru.pliev.Time}}
+\doxysubsubsection{\texorpdfstring{Time()}{Time()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{classru_1_1pliev_1_1_time_af868021ea518e4f316cb552792d57d27} 
+ru.\+pliev.\+Time.\+Time (\begin{DoxyParamCaption}\item[{int}]{seconds}{}\end{DoxyParamCaption})}
+
+Создаёт объект времени из общего количества секунд.
+
+
+\begin{DoxyParams}{Parameters}
+{\em seconds} & количество секунд (неотрицательное) \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Illegal\+Argument\+Exception} & если seconds отрицательное \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classru_1_1pliev_1_1_time_afae672e02744c912b42b0de894de9563}\index{ru.pliev.Time@{ru.pliev.Time}!Time@{Time}}
+\index{Time@{Time}!ru.pliev.Time@{ru.pliev.Time}}
+\doxysubsubsection{\texorpdfstring{Time()}{Time()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{classru_1_1pliev_1_1_time_afae672e02744c912b42b0de894de9563} 
+ru.\+pliev.\+Time.\+Time (\begin{DoxyParamCaption}\item[{int}]{hours}{, }\item[{int}]{minutes}{, }\item[{int}]{seconds}{}\end{DoxyParamCaption})}
+
+Создаёт объект времени из часов, минут и секунд.
+
+
+\begin{DoxyParams}{Parameters}
+{\em hours} & часы (неотрицательное) \\
+\hline
+{\em minutes} & минуты (неотрицательное) \\
+\hline
+{\em seconds} & секунды (неотрицательное) \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Illegal\+Argument\+Exception} & если любой аргумент отрицательный \\
+\hline
+\end{DoxyExceptions}

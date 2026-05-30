@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.16.1" xml:lang="en-US">
+  <compounddef id="dir_f10c2334a10fd7b7de68d34712dc62d3" kind="dir">
+    <compoundname>ru/pliev</compoundname>
+    <innerdir refid="dir_11906302ad40e692b69eaab710d4b5ea">ru/pliev/birds</innerdir>
+    <innerdir refid="dir_e50d8474ce3f92cca7e33c3037aac99b">ru/pliev/departmentAndEmpoyee</innerdir>
+    <innerdir refid="dir_d63b2a5148cd53a2bd82712f898beb80">ru/pliev/main</innerdir>
+    <innerdir refid="dir_29ea8396b6c47021ab651da006c4397c">ru/pliev/points</innerdir>
+    <innerfile refid="_binary_tree_node_8java">BinaryTreeNode.java</innerfile>
+    <innerfile refid="_lab3_8java">Lab3.java</innerfile>
+    <innerfile refid="_name_8java">Name.java</innerfile>
+    <innerfile refid="_time_8java">Time.java</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="ru/pliev/"/>
+  </compounddef>
+</doxygen>

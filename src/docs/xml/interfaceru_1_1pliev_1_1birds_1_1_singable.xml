@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.16.1" xml:lang="en-US">
+  <compounddef id="interfaceru_1_1pliev_1_1birds_1_1_singable" kind="interface" language="Java" prot="public">
+    <compoundname>ru::pliev::birds::Singable</compoundname>
+    <derivedcompoundref refid="classru_1_1pliev_1_1birds_1_1_bird" prot="public" virt="non-virtual">ru.pliev.birds.Bird</derivedcompoundref>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="interfaceru_1_1pliev_1_1birds_1_1_singable_1a3859f379e3ec264c95556b1314c3ec1c" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>void</type>
+        <definition>void ru.pliev.birds.Singable.sing</definition>
+        <argsstring>()</argsstring>
+        <name>sing</name>
+        <qualifiedname>ru.pliev.birds.Singable.sing</qualifiedname>
+        <reimplementedby refid="classru_1_1pliev_1_1birds_1_1_xD0_xA1uckoo_1a65eecbac937f6ae49feef21e1666c88b">sing</reimplementedby>
+        <reimplementedby refid="classru_1_1pliev_1_1birds_1_1_bird_1a11efb3def7ceb47705e893debbdf959e">sing</reimplementedby>
+        <reimplementedby refid="classru_1_1pliev_1_1birds_1_1_parrot_1ab9a0b0ae5b59e1034a8e3d33e946ff99">sing</reimplementedby>
+        <reimplementedby refid="classru_1_1pliev_1_1birds_1_1_sparrow_1a8a782ed8669eb02eb4f95875afe3a57a">sing</reimplementedby>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/birds/Singable.java" line="8" column="10"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Функциональный интерфейс для объектов, умеющих петь. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>ru.pliev.birds.Singable</label>
+        <link refid="interfaceru_1_1pliev_1_1birds_1_1_singable"/>
+      </node>
+      <node id="2">
+        <label>ru.pliev.birds.Bird</label>
+        <link refid="classru_1_1pliev_1_1birds_1_1_bird"/>
+        <childnode refid="1" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>ru.pliev.birds.Parrot</label>
+        <link refid="classru_1_1pliev_1_1birds_1_1_parrot"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>ru.pliev.birds.Sparrow</label>
+        <link refid="classru_1_1pliev_1_1birds_1_1_sparrow"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>ru.pliev.birds.Сuckoo</label>
+        <link refid="classru_1_1pliev_1_1birds_1_1_xD0_xA1uckoo"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <location file="ru/pliev/birds/Singable.java" line="6" column="18" bodyfile="ru/pliev/birds/Singable.java" bodystart="6" bodyend="9"/>
+    <listofallmembers>
+      <member refid="interfaceru_1_1pliev_1_1birds_1_1_singable_1a3859f379e3ec264c95556b1314c3ec1c" prot="public" virt="non-virtual"><scope>ru::pliev::birds::Singable</scope><name>sing</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

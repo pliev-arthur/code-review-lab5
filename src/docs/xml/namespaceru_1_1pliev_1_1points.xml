@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.16.1" xml:lang="en-US">
+  <compounddef id="namespaceru_1_1pliev_1_1points" kind="namespace" language="Java">
+    <compoundname>ru::pliev::points</compoundname>
+    <innerclass refid="classru_1_1pliev_1_1points_1_1_point2_d" prot="public">ru::pliev::points::Point2D</innerclass>
+    <innerclass refid="classru_1_1pliev_1_1points_1_1_point3_d" prot="public">ru::pliev::points::Point3D</innerclass>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="ru/pliev/points/Point2D.java" line="1" column="15"/>
+  </compounddef>
+</doxygen>

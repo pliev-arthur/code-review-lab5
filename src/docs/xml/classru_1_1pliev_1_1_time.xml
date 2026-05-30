@@ -1,0 +1,229 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.16.1" xml:lang="en-US">
+  <compounddef id="classru_1_1pliev_1_1_time" kind="class" language="Java" prot="public">
+    <compoundname>ru::pliev::Time</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classru_1_1pliev_1_1_time_1a64af7509ba06d6dfbfd8505210c449fe" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int ru.pliev.Time.seconds</definition>
+        <argsstring></argsstring>
+        <name>seconds</name>
+        <qualifiedname>ru.pliev.Time.seconds</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/Time.java" line="73" column="15" bodyfile="ru/pliev/Time.java" bodystart="73" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classru_1_1pliev_1_1_time_1af868021ea518e4f316cb552792d57d27" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>ru.pliev.Time.Time</definition>
+        <argsstring>(int seconds)</argsstring>
+        <name>Time</name>
+        <qualifiedname>ru.pliev.Time.Time</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>seconds</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Создаёт объект времени из общего количества секунд.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>seconds</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>количество секунд (неотрицательное) </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>IllegalArgumentException</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>если seconds отрицательное </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/Time.java" line="81" column="10" bodyfile="ru/pliev/Time.java" bodystart="81" bodyend="89"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_time_1afae672e02744c912b42b0de894de9563" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>ru.pliev.Time.Time</definition>
+        <argsstring>(int hours, int minutes, int seconds)</argsstring>
+        <name>Time</name>
+        <qualifiedname>ru.pliev.Time.Time</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>hours</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>minutes</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>seconds</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+<para>Создаёт объект времени из часов, минут и секунд.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>hours</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>часы (неотрицательное) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>minutes</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>минуты (неотрицательное) </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>seconds</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>секунды (неотрицательное) </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>IllegalArgumentException</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>если любой аргумент отрицательный </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/Time.java" line="99" column="10" bodyfile="ru/pliev/Time.java" bodystart="99" bodyend="108"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_time_1a8adfb935c8764ef2d08b353558b994e5" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>int ru.pliev.Time.getSeconds</definition>
+        <argsstring>()</argsstring>
+        <name>getSeconds</name>
+        <qualifiedname>ru.pliev.Time.getSeconds</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/Time.java" line="110" column="14" bodyfile="ru/pliev/Time.java" bodystart="110" bodyend="112"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_time_1a35da51cb2c399fcf9c424b893401f74d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ru.pliev.Time.setSeconds</definition>
+        <argsstring>(int seconds)</argsstring>
+        <name>setSeconds</name>
+        <qualifiedname>ru.pliev.Time.setSeconds</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>seconds</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/Time.java" line="114" column="15" bodyfile="ru/pliev/Time.java" bodystart="114" bodyend="122"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_time_1a34019e4ba29e0dd491c1a111b4589edd" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>int ru.pliev.Time.getCurrentHours</definition>
+        <argsstring>()</argsstring>
+        <name>getCurrentHours</name>
+        <qualifiedname>ru.pliev.Time.getCurrentHours</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/Time.java" line="124" column="14" bodyfile="ru/pliev/Time.java" bodystart="124" bodyend="126"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_time_1a054ab8c1e0a77e98e08f744b0fff8401" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>int ru.pliev.Time.getCurrentMinutes</definition>
+        <argsstring>()</argsstring>
+        <name>getCurrentMinutes</name>
+        <qualifiedname>ru.pliev.Time.getCurrentMinutes</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/Time.java" line="128" column="14" bodyfile="ru/pliev/Time.java" bodystart="128" bodyend="130"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_time_1ae59d8875c9fa77d3d020b4e83c3aa66d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>int ru.pliev.Time.getCurrentSeconds</definition>
+        <argsstring>()</argsstring>
+        <name>getCurrentSeconds</name>
+        <qualifiedname>ru.pliev.Time.getCurrentSeconds</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/Time.java" line="132" column="14" bodyfile="ru/pliev/Time.java" bodystart="132" bodyend="134"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_time_1a7d4d8b45131617f02a03757f005d51a6" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String ru.pliev.Time.toString</definition>
+        <argsstring>()</argsstring>
+        <name>toString</name>
+        <qualifiedname>ru.pliev.Time.toString</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/Time.java" line="137" column="17" bodyfile="ru/pliev/Time.java" bodystart="137" bodyend="142"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Представляет время в пределах одних суток (от 00:00:00 до 23:59:59). Значение хранится в секундах; при превышении 24 часов автоматически зацикливается (mod 86400). </para>
+    </detaileddescription>
+    <location file="ru/pliev/Time.java" line="71" column="7" bodyfile="ru/pliev/Time.java" bodystart="71" bodyend="143"/>
+    <listofallmembers>
+      <member refid="classru_1_1pliev_1_1_time_1a34019e4ba29e0dd491c1a111b4589edd" prot="public" virt="non-virtual"><scope>ru::pliev::Time</scope><name>getCurrentHours</name></member>
+      <member refid="classru_1_1pliev_1_1_time_1a054ab8c1e0a77e98e08f744b0fff8401" prot="public" virt="non-virtual"><scope>ru::pliev::Time</scope><name>getCurrentMinutes</name></member>
+      <member refid="classru_1_1pliev_1_1_time_1ae59d8875c9fa77d3d020b4e83c3aa66d" prot="public" virt="non-virtual"><scope>ru::pliev::Time</scope><name>getCurrentSeconds</name></member>
+      <member refid="classru_1_1pliev_1_1_time_1a8adfb935c8764ef2d08b353558b994e5" prot="public" virt="non-virtual"><scope>ru::pliev::Time</scope><name>getSeconds</name></member>
+      <member refid="classru_1_1pliev_1_1_time_1a64af7509ba06d6dfbfd8505210c449fe" prot="private" virt="non-virtual"><scope>ru::pliev::Time</scope><name>seconds</name></member>
+      <member refid="classru_1_1pliev_1_1_time_1a35da51cb2c399fcf9c424b893401f74d" prot="public" virt="non-virtual"><scope>ru::pliev::Time</scope><name>setSeconds</name></member>
+      <member refid="classru_1_1pliev_1_1_time_1af868021ea518e4f316cb552792d57d27" prot="public" virt="non-virtual"><scope>ru::pliev::Time</scope><name>Time</name></member>
+      <member refid="classru_1_1pliev_1_1_time_1afae672e02744c912b42b0de894de9563" prot="public" virt="non-virtual"><scope>ru::pliev::Time</scope><name>Time</name></member>
+      <member refid="classru_1_1pliev_1_1_time_1a7d4d8b45131617f02a03757f005d51a6" prot="public" virt="non-virtual"><scope>ru::pliev::Time</scope><name>toString</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

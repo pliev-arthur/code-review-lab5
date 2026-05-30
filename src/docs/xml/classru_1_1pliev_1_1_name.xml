@@ -1,0 +1,249 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.16.1" xml:lang="en-US">
+  <compounddef id="classru_1_1pliev_1_1_name" kind="class" language="Java" prot="public">
+    <compoundname>ru::pliev::Name</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classru_1_1pliev_1_1_name_1af355c98b07e674e8f46dd7da1b85a167" prot="private" static="no" mutable="no">
+        <type>String</type>
+        <definition>String ru.pliev.Name.firstName</definition>
+        <argsstring></argsstring>
+        <name>firstName</name>
+        <qualifiedname>ru.pliev.Name.firstName</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/Name.java" line="70" column="18" bodyfile="ru/pliev/Name.java" bodystart="70" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classru_1_1pliev_1_1_name_1a136e0bddebe54579c9525efd83bd2b87" prot="private" static="no" mutable="no">
+        <type>String</type>
+        <definition>String ru.pliev.Name.lastName</definition>
+        <argsstring></argsstring>
+        <name>lastName</name>
+        <qualifiedname>ru.pliev.Name.lastName</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/Name.java" line="71" column="18" bodyfile="ru/pliev/Name.java" bodystart="71" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classru_1_1pliev_1_1_name_1a81782a7ee8c16408b7d6d97e7324341c" prot="private" static="no" mutable="no">
+        <type>String</type>
+        <definition>String ru.pliev.Name.patronymic</definition>
+        <argsstring></argsstring>
+        <name>patronymic</name>
+        <qualifiedname>ru.pliev.Name.patronymic</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/Name.java" line="72" column="18" bodyfile="ru/pliev/Name.java" bodystart="72" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classru_1_1pliev_1_1_name_1ae7cfd44e6fb4babd0442d208c79815e1" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>ru.pliev.Name.Name</definition>
+        <argsstring>(String firstName)</argsstring>
+        <name>Name</name>
+        <qualifiedname>ru.pliev.Name.Name</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>firstName</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/Name.java" line="74" column="10" bodyfile="ru/pliev/Name.java" bodystart="74" bodyend="78"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_name_1ab7fe6222ca95e3fe140e819f137da106" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>ru.pliev.Name.Name</definition>
+        <argsstring>(String lastName, String firstName)</argsstring>
+        <name>Name</name>
+        <qualifiedname>ru.pliev.Name.Name</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>lastName</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>firstName</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/Name.java" line="80" column="10" bodyfile="ru/pliev/Name.java" bodystart="80" bodyend="84"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_name_1a90e838b70223d5056f91c51c3c459331" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>ru.pliev.Name.Name</definition>
+        <argsstring>(String lastName, String firstName, String patronymic)</argsstring>
+        <name>Name</name>
+        <qualifiedname>ru.pliev.Name.Name</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>lastName</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>firstName</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>patronymic</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/Name.java" line="86" column="10" bodyfile="ru/pliev/Name.java" bodystart="86" bodyend="90"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_name_1a37cf83e293a430b946ca37dc0ed58bd0" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String ru.pliev.Name.getFirstName</definition>
+        <argsstring>()</argsstring>
+        <name>getFirstName</name>
+        <qualifiedname>ru.pliev.Name.getFirstName</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/Name.java" line="92" column="17" bodyfile="ru/pliev/Name.java" bodystart="92" bodyend="94"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_name_1a4b295a46a915cc5722ba4a3f4f427b12" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ru.pliev.Name.setFirstName</definition>
+        <argsstring>(String firstName)</argsstring>
+        <name>setFirstName</name>
+        <qualifiedname>ru.pliev.Name.setFirstName</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>firstName</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/Name.java" line="96" column="15" bodyfile="ru/pliev/Name.java" bodystart="96" bodyend="98"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_name_1aef54674b14aba42f602fb68e66bc0de3" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String ru.pliev.Name.getLastName</definition>
+        <argsstring>()</argsstring>
+        <name>getLastName</name>
+        <qualifiedname>ru.pliev.Name.getLastName</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/Name.java" line="100" column="17" bodyfile="ru/pliev/Name.java" bodystart="100" bodyend="102"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_name_1ae3c8cc39c52dd33d3080e2ad66b25541" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ru.pliev.Name.setLastName</definition>
+        <argsstring>(String lastName)</argsstring>
+        <name>setLastName</name>
+        <qualifiedname>ru.pliev.Name.setLastName</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>lastName</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/Name.java" line="104" column="15" bodyfile="ru/pliev/Name.java" bodystart="104" bodyend="106"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_name_1a3d5bac188548d648093523a3bc3d604e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String ru.pliev.Name.getPatronymic</definition>
+        <argsstring>()</argsstring>
+        <name>getPatronymic</name>
+        <qualifiedname>ru.pliev.Name.getPatronymic</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/Name.java" line="108" column="17" bodyfile="ru/pliev/Name.java" bodystart="108" bodyend="110"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_name_1ab13f7fd848dfd4478e4dca02a0dca0f8" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ru.pliev.Name.setPatronymic</definition>
+        <argsstring>(String patronymic)</argsstring>
+        <name>setPatronymic</name>
+        <qualifiedname>ru.pliev.Name.setPatronymic</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>patronymic</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/Name.java" line="112" column="15" bodyfile="ru/pliev/Name.java" bodystart="112" bodyend="114"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_name_1a4d2ca77e9c92fa0448d5b8c33e89e278" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String ru.pliev.Name.toString</definition>
+        <argsstring>()</argsstring>
+        <name>toString</name>
+        <qualifiedname>ru.pliev.Name.toString</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/Name.java" line="117" column="17" bodyfile="ru/pliev/Name.java" bodystart="117" bodyend="125"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Представляет имя человека, состоящее из фамилии, имени и отчества. Поддерживает частичное указание (только имя, имя + фамилия, полное ФИО). </para>
+    </detaileddescription>
+    <location file="ru/pliev/Name.java" line="68" column="7" bodyfile="ru/pliev/Name.java" bodystart="68" bodyend="126"/>
+    <listofallmembers>
+      <member refid="classru_1_1pliev_1_1_name_1af355c98b07e674e8f46dd7da1b85a167" prot="private" virt="non-virtual"><scope>ru::pliev::Name</scope><name>firstName</name></member>
+      <member refid="classru_1_1pliev_1_1_name_1a37cf83e293a430b946ca37dc0ed58bd0" prot="public" virt="non-virtual"><scope>ru::pliev::Name</scope><name>getFirstName</name></member>
+      <member refid="classru_1_1pliev_1_1_name_1aef54674b14aba42f602fb68e66bc0de3" prot="public" virt="non-virtual"><scope>ru::pliev::Name</scope><name>getLastName</name></member>
+      <member refid="classru_1_1pliev_1_1_name_1a3d5bac188548d648093523a3bc3d604e" prot="public" virt="non-virtual"><scope>ru::pliev::Name</scope><name>getPatronymic</name></member>
+      <member refid="classru_1_1pliev_1_1_name_1a136e0bddebe54579c9525efd83bd2b87" prot="private" virt="non-virtual"><scope>ru::pliev::Name</scope><name>lastName</name></member>
+      <member refid="classru_1_1pliev_1_1_name_1ae7cfd44e6fb4babd0442d208c79815e1" prot="public" virt="non-virtual"><scope>ru::pliev::Name</scope><name>Name</name></member>
+      <member refid="classru_1_1pliev_1_1_name_1ab7fe6222ca95e3fe140e819f137da106" prot="public" virt="non-virtual"><scope>ru::pliev::Name</scope><name>Name</name></member>
+      <member refid="classru_1_1pliev_1_1_name_1a90e838b70223d5056f91c51c3c459331" prot="public" virt="non-virtual"><scope>ru::pliev::Name</scope><name>Name</name></member>
+      <member refid="classru_1_1pliev_1_1_name_1a81782a7ee8c16408b7d6d97e7324341c" prot="private" virt="non-virtual"><scope>ru::pliev::Name</scope><name>patronymic</name></member>
+      <member refid="classru_1_1pliev_1_1_name_1a4b295a46a915cc5722ba4a3f4f427b12" prot="public" virt="non-virtual"><scope>ru::pliev::Name</scope><name>setFirstName</name></member>
+      <member refid="classru_1_1pliev_1_1_name_1ae3c8cc39c52dd33d3080e2ad66b25541" prot="public" virt="non-virtual"><scope>ru::pliev::Name</scope><name>setLastName</name></member>
+      <member refid="classru_1_1pliev_1_1_name_1ab13f7fd848dfd4478e4dca02a0dca0f8" prot="public" virt="non-virtual"><scope>ru::pliev::Name</scope><name>setPatronymic</name></member>
+      <member refid="classru_1_1pliev_1_1_name_1a4d2ca77e9c92fa0448d5b8c33e89e278" prot="public" virt="non-virtual"><scope>ru::pliev::Name</scope><name>toString</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

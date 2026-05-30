@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.16.1" xml:lang="en-US">
+  <compounddef id="_parrot_8java" kind="file" language="Java">
+    <compoundname>Parrot.java</compoundname>
+    <includes local="no">java.util.Random</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>ru/pliev/birds/Parrot.java</label>
+        <link refid="_parrot_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.util.Random</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classru_1_1pliev_1_1birds_1_1_parrot" prot="public">ru::pliev::birds::Parrot</innerclass>
+    <innernamespace refid="namespaceru_1_1pliev_1_1birds">ru::pliev::birds</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="ru/pliev/birds/Parrot.java"/>
+  </compounddef>
+</doxygen>

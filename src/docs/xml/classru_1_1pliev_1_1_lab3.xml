@@ -1,0 +1,154 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.16.1" xml:lang="en-US">
+  <compounddef id="classru_1_1pliev_1_1_lab3" kind="class" language="Java" prot="public">
+    <compoundname>ru::pliev::Lab3</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classru_1_1pliev_1_1_lab3_1a9c660a4be4314b9404f0dc4fe13bb523" prot="private" static="no" mutable="no">
+        <type>final Scanner</type>
+        <definition>final Scanner ru.pliev.Lab3.scanner</definition>
+        <argsstring></argsstring>
+        <name>scanner</name>
+        <qualifiedname>ru.pliev.Lab3.scanner</qualifiedname>
+        <initializer>= new Scanner(System.in).useLocale(Locale.US)</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/Lab3.java" line="204" column="27" bodyfile="ru/pliev/Lab3.java" bodystart="204" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classru_1_1pliev_1_1_lab3_1a2c0273037a950ddf970e9371ba01f2a5" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ru.pliev.Lab3.run</definition>
+        <argsstring>()</argsstring>
+        <name>run</name>
+        <qualifiedname>ru.pliev.Lab3.run</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/Lab3.java" line="206" column="17" bodyfile="ru/pliev/Lab3.java" bodystart="206" bodyend="242"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_lab3_1a57dce0241ce83645c39ba524df27405c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ru.pliev.Lab3.runTask1_2</definition>
+        <argsstring>()</argsstring>
+        <name>runTask1_2</name>
+        <qualifiedname>ru.pliev.Lab3.runTask1_2</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/Lab3.java" line="244" column="17" bodyfile="ru/pliev/Lab3.java" bodystart="244" bodyend="251"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_lab3_1a9c7cae0b15da763c870da82960011c20" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ru.pliev.Lab3.runTask1_11</definition>
+        <argsstring>()</argsstring>
+        <name>runTask1_11</name>
+        <qualifiedname>ru.pliev.Lab3.runTask1_11</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/Lab3.java" line="253" column="17" bodyfile="ru/pliev/Lab3.java" bodystart="253" bodyend="270"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_lab3_1a4419444b40433a5d7d71446cd418a128" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ru.pliev.Lab3.runTask2_4</definition>
+        <argsstring>()</argsstring>
+        <name>runTask2_4</name>
+        <qualifiedname>ru.pliev.Lab3.runTask2_4</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/Lab3.java" line="272" column="17" bodyfile="ru/pliev/Lab3.java" bodystart="272" bodyend="290"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_lab3_1a6da7c23fadb182d1e1e1030c5c98c9a6" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ru.pliev.Lab3.runTask3_5</definition>
+        <argsstring>()</argsstring>
+        <name>runTask3_5</name>
+        <qualifiedname>ru.pliev.Lab3.runTask3_5</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/Lab3.java" line="292" column="17" bodyfile="ru/pliev/Lab3.java" bodystart="292" bodyend="299"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_lab3_1a33316540aab3327187533c2150aabf30" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ru.pliev.Lab3.runTask4_3</definition>
+        <argsstring>()</argsstring>
+        <name>runTask4_3</name>
+        <qualifiedname>ru.pliev.Lab3.runTask4_3</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/Lab3.java" line="301" column="17" bodyfile="ru/pliev/Lab3.java" bodystart="301" bodyend="311"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_lab3_1a6b85a000e671545112f323d79ffdf05f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ru.pliev.Lab3.runTask5_2</definition>
+        <argsstring>()</argsstring>
+        <name>runTask5_2</name>
+        <qualifiedname>ru.pliev.Lab3.runTask5_2</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/Lab3.java" line="313" column="17" bodyfile="ru/pliev/Lab3.java" bodystart="313" bodyend="323"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1_lab3_1a418a6bd5fd3eefc49fa2b041af8b8309" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ru.pliev.Lab3.runTask6_2</definition>
+        <argsstring>()</argsstring>
+        <name>runTask6_2</name>
+        <qualifiedname>ru.pliev.Lab3.runTask6_2</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/Lab3.java" line="325" column="17" bodyfile="ru/pliev/Lab3.java" bodystart="325" bodyend="336"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Консольное приложение для лабораторной работы №3. Предоставляет меню с задачами: 1.2 (<ref refid="classru_1_1pliev_1_1_time" kindref="compound">Time</ref>), 1.11 (Department/Employee), 2.4 (<ref refid="classru_1_1pliev_1_1_binary_tree_node" kindref="compound">BinaryTreeNode</ref>), 3.5 (<ref refid="classru_1_1pliev_1_1points_1_1_point3_d" kindref="compound">Point3D</ref>), 4.3 (<ref refid="classru_1_1pliev_1_1birds_1_1_bird" kindref="compound">Bird</ref> hierarchy), 5.2 (all creatures singing), 6.2 (Point2D/Point3D equals). </para>
+    </detaileddescription>
+    <location file="ru/pliev/Lab3.java" line="202" column="7" bodyfile="ru/pliev/Lab3.java" bodystart="202" bodyend="337"/>
+    <listofallmembers>
+      <member refid="classru_1_1pliev_1_1_lab3_1a2c0273037a950ddf970e9371ba01f2a5" prot="public" virt="non-virtual"><scope>ru::pliev::Lab3</scope><name>run</name></member>
+      <member refid="classru_1_1pliev_1_1_lab3_1a9c7cae0b15da763c870da82960011c20" prot="public" virt="non-virtual"><scope>ru::pliev::Lab3</scope><name>runTask1_11</name></member>
+      <member refid="classru_1_1pliev_1_1_lab3_1a57dce0241ce83645c39ba524df27405c" prot="public" virt="non-virtual"><scope>ru::pliev::Lab3</scope><name>runTask1_2</name></member>
+      <member refid="classru_1_1pliev_1_1_lab3_1a4419444b40433a5d7d71446cd418a128" prot="public" virt="non-virtual"><scope>ru::pliev::Lab3</scope><name>runTask2_4</name></member>
+      <member refid="classru_1_1pliev_1_1_lab3_1a6da7c23fadb182d1e1e1030c5c98c9a6" prot="public" virt="non-virtual"><scope>ru::pliev::Lab3</scope><name>runTask3_5</name></member>
+      <member refid="classru_1_1pliev_1_1_lab3_1a33316540aab3327187533c2150aabf30" prot="public" virt="non-virtual"><scope>ru::pliev::Lab3</scope><name>runTask4_3</name></member>
+      <member refid="classru_1_1pliev_1_1_lab3_1a6b85a000e671545112f323d79ffdf05f" prot="public" virt="non-virtual"><scope>ru::pliev::Lab3</scope><name>runTask5_2</name></member>
+      <member refid="classru_1_1pliev_1_1_lab3_1a418a6bd5fd3eefc49fa2b041af8b8309" prot="public" virt="non-virtual"><scope>ru::pliev::Lab3</scope><name>runTask6_2</name></member>
+      <member refid="classru_1_1pliev_1_1_lab3_1a9c660a4be4314b9404f0dc4fe13bb523" prot="private" virt="non-virtual"><scope>ru::pliev::Lab3</scope><name>scanner</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

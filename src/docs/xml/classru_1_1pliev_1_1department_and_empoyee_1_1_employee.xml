@@ -1,0 +1,196 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.16.1" xml:lang="en-US">
+  <compounddef id="classru_1_1pliev_1_1department_and_empoyee_1_1_employee" kind="class" language="Java" prot="public">
+    <compoundname>ru::pliev::departmentAndEmpoyee::Employee</compoundname>
+    <sectiondef kind="package-attrib">
+      <memberdef kind="variable" id="classru_1_1pliev_1_1department_and_empoyee_1_1_employee_1a4da58242396ebaedb63b57f0d2af805a" prot="package" static="no" mutable="no">
+        <type>String</type>
+        <definition>String ru.pliev.departmentAndEmpoyee.Employee.name</definition>
+        <argsstring></argsstring>
+        <name>name</name>
+        <qualifiedname>ru.pliev.departmentAndEmpoyee.Employee.name</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/departmentAndEmpoyee/Employee.java" line="9" column="12" bodyfile="ru/pliev/departmentAndEmpoyee/Employee.java" bodystart="9" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classru_1_1pliev_1_1department_and_empoyee_1_1_employee_1ae68dc762469672174882141e698072c2" prot="package" static="no" mutable="no">
+        <type><ref refid="classru_1_1pliev_1_1department_and_empoyee_1_1_department" kindref="compound">Department</ref></type>
+        <definition>Department ru.pliev.departmentAndEmpoyee.Employee.department</definition>
+        <argsstring></argsstring>
+        <name>department</name>
+        <qualifiedname>ru.pliev.departmentAndEmpoyee.Employee.department</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/departmentAndEmpoyee/Employee.java" line="10" column="16" bodyfile="ru/pliev/departmentAndEmpoyee/Employee.java" bodystart="10" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classru_1_1pliev_1_1department_and_empoyee_1_1_employee_1ad8a8768326b2023e89a3185d40bad584" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>ru.pliev.departmentAndEmpoyee.Employee.Employee</definition>
+        <argsstring>(String name)</argsstring>
+        <name>Employee</name>
+        <qualifiedname>ru.pliev.departmentAndEmpoyee.Employee.Employee</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>name</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/departmentAndEmpoyee/Employee.java" line="12" column="12" bodyfile="ru/pliev/departmentAndEmpoyee/Employee.java" bodystart="12" bodyend="15"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1department_and_empoyee_1_1_employee_1ad7aa45c8b0fecaa861c13a847af28a9c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>ru.pliev.departmentAndEmpoyee.Employee.Employee</definition>
+        <argsstring>(String name, Department department)</argsstring>
+        <name>Employee</name>
+        <qualifiedname>ru.pliev.departmentAndEmpoyee.Employee.Employee</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>name</declname>
+        </param>
+        <param>
+          <type><ref refid="classru_1_1pliev_1_1department_and_empoyee_1_1_department" kindref="compound">Department</ref></type>
+          <declname>department</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/departmentAndEmpoyee/Employee.java" line="17" column="12" bodyfile="ru/pliev/departmentAndEmpoyee/Employee.java" bodystart="17" bodyend="20"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1department_and_empoyee_1_1_employee_1a0c9ca654e99535842757a69b6e3dacaf" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String ru.pliev.departmentAndEmpoyee.Employee.getName</definition>
+        <argsstring>()</argsstring>
+        <name>getName</name>
+        <qualifiedname>ru.pliev.departmentAndEmpoyee.Employee.getName</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/departmentAndEmpoyee/Employee.java" line="22" column="19" bodyfile="ru/pliev/departmentAndEmpoyee/Employee.java" bodystart="22" bodyend="24"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1department_and_empoyee_1_1_employee_1ac67f3862d1f5fcc0db3e4711d82c5e9f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ru.pliev.departmentAndEmpoyee.Employee.setName</definition>
+        <argsstring>(String name)</argsstring>
+        <name>setName</name>
+        <qualifiedname>ru.pliev.departmentAndEmpoyee.Employee.setName</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>name</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/departmentAndEmpoyee/Employee.java" line="26" column="17" bodyfile="ru/pliev/departmentAndEmpoyee/Employee.java" bodystart="26" bodyend="28"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1department_and_empoyee_1_1_employee_1a00e4446325cd7b79a4ff86ca54d7ecee" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="classru_1_1pliev_1_1department_and_empoyee_1_1_department" kindref="compound">Department</ref></type>
+        <definition>Department ru.pliev.departmentAndEmpoyee.Employee.getDepartment</definition>
+        <argsstring>()</argsstring>
+        <name>getDepartment</name>
+        <qualifiedname>ru.pliev.departmentAndEmpoyee.Employee.getDepartment</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/departmentAndEmpoyee/Employee.java" line="30" column="23" bodyfile="ru/pliev/departmentAndEmpoyee/Employee.java" bodystart="30" bodyend="32"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1department_and_empoyee_1_1_employee_1a696e5b405fb96c98e30c2353effeb2f5" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ru.pliev.departmentAndEmpoyee.Employee.setDepartment</definition>
+        <argsstring>(Department department)</argsstring>
+        <name>setDepartment</name>
+        <qualifiedname>ru.pliev.departmentAndEmpoyee.Employee.setDepartment</qualifiedname>
+        <param>
+          <type><ref refid="classru_1_1pliev_1_1department_and_empoyee_1_1_department" kindref="compound">Department</ref></type>
+          <declname>department</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/departmentAndEmpoyee/Employee.java" line="34" column="17" bodyfile="ru/pliev/departmentAndEmpoyee/Employee.java" bodystart="34" bodyend="36"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1department_and_empoyee_1_1_employee_1a1a937f273710484a657c9d5f197f3380" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String ru.pliev.departmentAndEmpoyee.Employee.toString</definition>
+        <argsstring>()</argsstring>
+        <name>toString</name>
+        <qualifiedname>ru.pliev.departmentAndEmpoyee.Employee.toString</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/departmentAndEmpoyee/Employee.java" line="39" column="19" bodyfile="ru/pliev/departmentAndEmpoyee/Employee.java" bodystart="39" bodyend="51"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Представляет сотрудника организации. Хранит имя и ссылку на отдел, в котором работает сотрудник. </para>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>ru.pliev.departmentAndEmpoyee.Employee</label>
+        <link refid="classru_1_1pliev_1_1department_and_empoyee_1_1_employee"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>department</edgelabel>
+        </childnode>
+      </node>
+      <node id="2">
+        <label>ru.pliev.departmentAndEmpoyee.Department</label>
+        <link refid="classru_1_1pliev_1_1department_and_empoyee_1_1_department"/>
+        <childnode refid="3" relation="usage">
+          <edgelabel>boss</edgelabel>
+        </childnode>
+      </node>
+      <node id="3">
+        <label>ru.pliev.departmentAndEmpoyee.Employee</label>
+        <link refid="classru_1_1pliev_1_1department_and_empoyee_1_1_employee"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>department</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="ru/pliev/departmentAndEmpoyee/Employee.java" line="7" column="7" bodyfile="ru/pliev/departmentAndEmpoyee/Employee.java" bodystart="7" bodyend="52"/>
+    <listofallmembers>
+      <member refid="classru_1_1pliev_1_1department_and_empoyee_1_1_employee_1ae68dc762469672174882141e698072c2" prot="package" virt="non-virtual"><scope>ru::pliev::departmentAndEmpoyee::Employee</scope><name>department</name></member>
+      <member refid="classru_1_1pliev_1_1department_and_empoyee_1_1_employee_1ad8a8768326b2023e89a3185d40bad584" prot="public" virt="non-virtual"><scope>ru::pliev::departmentAndEmpoyee::Employee</scope><name>Employee</name></member>
+      <member refid="classru_1_1pliev_1_1department_and_empoyee_1_1_employee_1ad7aa45c8b0fecaa861c13a847af28a9c" prot="public" virt="non-virtual"><scope>ru::pliev::departmentAndEmpoyee::Employee</scope><name>Employee</name></member>
+      <member refid="classru_1_1pliev_1_1department_and_empoyee_1_1_employee_1a00e4446325cd7b79a4ff86ca54d7ecee" prot="public" virt="non-virtual"><scope>ru::pliev::departmentAndEmpoyee::Employee</scope><name>getDepartment</name></member>
+      <member refid="classru_1_1pliev_1_1department_and_empoyee_1_1_employee_1a0c9ca654e99535842757a69b6e3dacaf" prot="public" virt="non-virtual"><scope>ru::pliev::departmentAndEmpoyee::Employee</scope><name>getName</name></member>
+      <member refid="classru_1_1pliev_1_1department_and_empoyee_1_1_employee_1a4da58242396ebaedb63b57f0d2af805a" prot="package" virt="non-virtual"><scope>ru::pliev::departmentAndEmpoyee::Employee</scope><name>name</name></member>
+      <member refid="classru_1_1pliev_1_1department_and_empoyee_1_1_employee_1a696e5b405fb96c98e30c2353effeb2f5" prot="public" virt="non-virtual"><scope>ru::pliev::departmentAndEmpoyee::Employee</scope><name>setDepartment</name></member>
+      <member refid="classru_1_1pliev_1_1department_and_empoyee_1_1_employee_1ac67f3862d1f5fcc0db3e4711d82c5e9f" prot="public" virt="non-virtual"><scope>ru::pliev::departmentAndEmpoyee::Employee</scope><name>setName</name></member>
+      <member refid="classru_1_1pliev_1_1department_and_empoyee_1_1_employee_1a1a937f273710484a657c9d5f197f3380" prot="public" virt="non-virtual"><scope>ru::pliev::departmentAndEmpoyee::Employee</scope><name>toString</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

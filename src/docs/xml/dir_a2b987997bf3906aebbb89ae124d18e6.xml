@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.16.1" xml:lang="en-US">
+  <compounddef id="dir_a2b987997bf3906aebbb89ae124d18e6" kind="dir">
+    <compoundname>ru</compoundname>
+    <innerdir refid="dir_f10c2334a10fd7b7de68d34712dc62d3">ru/pliev</innerdir>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="ru/"/>
+  </compounddef>
+</doxygen>

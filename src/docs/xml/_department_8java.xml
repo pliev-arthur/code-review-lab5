@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.16.1" xml:lang="en-US">
+  <compounddef id="_department_8java" kind="file" language="Java">
+    <compoundname>Department.java</compoundname>
+    <includes local="no">java.util.ArrayList</includes>
+    <includes local="no">java.util.List</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>ru/pliev/departmentAndEmpoyee/Department.java</label>
+        <link refid="_department_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>java.util.ArrayList</label>
+      </node>
+      <node id="3">
+        <label>java.util.List</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classru_1_1pliev_1_1department_and_empoyee_1_1_department" prot="public">ru::pliev::departmentAndEmpoyee::Department</innerclass>
+    <innernamespace refid="namespaceru_1_1pliev_1_1department_and_empoyee">ru::pliev::departmentAndEmpoyee</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="ru/pliev/departmentAndEmpoyee/Department.java"/>
+  </compounddef>
+</doxygen>

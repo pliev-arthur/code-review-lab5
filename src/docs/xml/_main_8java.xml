@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.16.1" xml:lang="en-US">
+  <compounddef id="_main_8java" kind="file" language="Java">
+    <compoundname>Main.java</compoundname>
+    <includes local="no">ru.pliev.Lab3</includes>
+    <incdepgraph>
+      <node id="1">
+        <label>ru/pliev/main/Main.java</label>
+        <link refid="_main_8java"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>ru.pliev.Lab3</label>
+      </node>
+    </incdepgraph>
+    <innerclass refid="classru_1_1pliev_1_1main_1_1_main" prot="public">ru::pliev::main::Main</innerclass>
+    <innernamespace refid="namespaceru_1_1pliev_1_1main">ru::pliev::main</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="ru/pliev/main/Main.java"/>
+  </compounddef>
+</doxygen>

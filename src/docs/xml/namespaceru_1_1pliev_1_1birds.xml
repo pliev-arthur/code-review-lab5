@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.16.1" xml:lang="en-US">
+  <compounddef id="namespaceru_1_1pliev_1_1birds" kind="namespace" language="Java">
+    <compoundname>ru::pliev::birds</compoundname>
+    <innerclass refid="classru_1_1pliev_1_1birds_1_1_xD0_xA1uckoo" prot="public">ru::pliev::birds::Сuckoo</innerclass>
+    <innerclass refid="classru_1_1pliev_1_1birds_1_1_bird" prot="public">ru::pliev::birds::Bird</innerclass>
+    <innerclass refid="classru_1_1pliev_1_1birds_1_1_parrot" prot="public">ru::pliev::birds::Parrot</innerclass>
+    <innerclass refid="interfaceru_1_1pliev_1_1birds_1_1_singable" prot="public">ru::pliev::birds::Singable</innerclass>
+    <innerclass refid="classru_1_1pliev_1_1birds_1_1_sparrow" prot="public">ru::pliev::birds::Sparrow</innerclass>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="ru/pliev/birds/Сuckoo.java" line="33" column="15"/>
+  </compounddef>
+</doxygen>

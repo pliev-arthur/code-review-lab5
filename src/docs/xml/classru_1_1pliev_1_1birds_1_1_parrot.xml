@@ -1,0 +1,156 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.16.1" xml:lang="en-US">
+  <compounddef id="classru_1_1pliev_1_1birds_1_1_parrot" kind="class" language="Java" prot="public">
+    <compoundname>ru::pliev::birds::Parrot</compoundname>
+    <basecompoundref refid="classru_1_1pliev_1_1birds_1_1_bird" prot="public" virt="non-virtual">ru.pliev.birds.Bird</basecompoundref>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="classru_1_1pliev_1_1birds_1_1_parrot_1a51ce473f554c07c399ee8de07ff75303" prot="private" static="yes" mutable="no">
+        <type>final Random</type>
+        <definition>final Random ru.pliev.birds.Parrot.RANDOM</definition>
+        <argsstring></argsstring>
+        <name>RANDOM</name>
+        <qualifiedname>ru.pliev.birds.Parrot.RANDOM</qualifiedname>
+        <initializer>= new Random()</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/birds/Parrot.java" line="44" column="33" bodyfile="ru/pliev/birds/Parrot.java" bodystart="44" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classru_1_1pliev_1_1birds_1_1_parrot_1a023104888d7f52bc76cc314136fdaf5f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>ru.pliev.birds.Parrot.Parrot</definition>
+        <argsstring>(String text)</argsstring>
+        <name>Parrot</name>
+        <qualifiedname>ru.pliev.birds.Parrot.Parrot</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>text</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/birds/Parrot.java" line="46" column="12" bodyfile="ru/pliev/birds/Parrot.java" bodystart="46" bodyend="48"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1birds_1_1_parrot_1adb67314cb63a9711a7be0893d35f7c0c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ru.pliev.birds.Parrot.setText</definition>
+        <argsstring>(String text)</argsstring>
+        <name>setText</name>
+        <qualifiedname>ru.pliev.birds.Parrot.setText</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>text</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/birds/Parrot.java" line="50" column="17" bodyfile="ru/pliev/birds/Parrot.java" bodystart="50" bodyend="52"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1birds_1_1_parrot_1a3e205429b36433cbd80eadf3d29ee249" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String ru.pliev.birds.Parrot.getText</definition>
+        <argsstring>()</argsstring>
+        <name>getText</name>
+        <qualifiedname>ru.pliev.birds.Parrot.getText</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/birds/Parrot.java" line="54" column="19" bodyfile="ru/pliev/birds/Parrot.java" bodystart="54" bodyend="56"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1birds_1_1_parrot_1ab9a0b0ae5b59e1034a8e3d33e946ff99" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ru.pliev.birds.Parrot.sing</definition>
+        <argsstring>()</argsstring>
+        <name>sing</name>
+        <qualifiedname>ru.pliev.birds.Parrot.sing</qualifiedname>
+        <reimplements refid="classru_1_1pliev_1_1birds_1_1_bird_1a11efb3def7ceb47705e893debbdf959e">sing</reimplements>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/birds/Parrot.java" line="59" column="17" bodyfile="ru/pliev/birds/Parrot.java" bodystart="59" bodyend="64"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1birds_1_1_parrot_1af2a30e94893ffdf8e4c692906ecc4126" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String ru.pliev.birds.Parrot.toString</definition>
+        <argsstring>()</argsstring>
+        <name>toString</name>
+        <qualifiedname>ru.pliev.birds.Parrot.toString</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/birds/Parrot.java" line="67" column="19" bodyfile="ru/pliev/birds/Parrot.java" bodystart="67" bodyend="69"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Попугай. Повторяет заданный текст, произнося случайное число первых символов. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>ru.pliev.birds.Parrot</label>
+        <link refid="classru_1_1pliev_1_1birds_1_1_parrot"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>ru.pliev.birds.Bird</label>
+        <link refid="classru_1_1pliev_1_1birds_1_1_bird"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>ru.pliev.birds.Singable</label>
+        <link refid="interfaceru_1_1pliev_1_1birds_1_1_singable"/>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>ru.pliev.birds.Parrot</label>
+        <link refid="classru_1_1pliev_1_1birds_1_1_parrot"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>ru.pliev.birds.Bird</label>
+        <link refid="classru_1_1pliev_1_1birds_1_1_bird"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>ru.pliev.birds.Singable</label>
+        <link refid="interfaceru_1_1pliev_1_1birds_1_1_singable"/>
+      </node>
+    </collaborationgraph>
+    <location file="ru/pliev/birds/Parrot.java" line="42" column="7" bodyfile="ru/pliev/birds/Parrot.java" bodystart="42" bodyend="70"/>
+    <listofallmembers>
+      <member refid="classru_1_1pliev_1_1birds_1_1_parrot_1a3e205429b36433cbd80eadf3d29ee249" prot="public" virt="non-virtual"><scope>ru::pliev::birds::Parrot</scope><name>getText</name></member>
+      <member refid="classru_1_1pliev_1_1birds_1_1_parrot_1a023104888d7f52bc76cc314136fdaf5f" prot="public" virt="non-virtual"><scope>ru::pliev::birds::Parrot</scope><name>Parrot</name></member>
+      <member refid="classru_1_1pliev_1_1birds_1_1_parrot_1a51ce473f554c07c399ee8de07ff75303" prot="private" virt="non-virtual"><scope>ru::pliev::birds::Parrot</scope><name>RANDOM</name></member>
+      <member refid="classru_1_1pliev_1_1birds_1_1_parrot_1adb67314cb63a9711a7be0893d35f7c0c" prot="public" virt="non-virtual"><scope>ru::pliev::birds::Parrot</scope><name>setText</name></member>
+      <member refid="classru_1_1pliev_1_1birds_1_1_parrot_1ab9a0b0ae5b59e1034a8e3d33e946ff99" prot="public" virt="non-virtual"><scope>ru::pliev::birds::Parrot</scope><name>sing</name></member>
+      <member refid="classru_1_1pliev_1_1birds_1_1_bird_1a690a91665e85fb1c902ffc0746e5951b" prot="protected" virt="non-virtual"><scope>ru::pliev::birds::Parrot</scope><name>sound</name></member>
+      <member refid="classru_1_1pliev_1_1birds_1_1_parrot_1af2a30e94893ffdf8e4c692906ecc4126" prot="public" virt="non-virtual"><scope>ru::pliev::birds::Parrot</scope><name>toString</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

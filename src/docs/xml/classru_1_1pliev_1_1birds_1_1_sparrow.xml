@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.16.1" xml:lang="en-US">
+  <compounddef id="classru_1_1pliev_1_1birds_1_1_sparrow" kind="class" language="Java" prot="public">
+    <compoundname>ru::pliev::birds::Sparrow</compoundname>
+    <basecompoundref refid="classru_1_1pliev_1_1birds_1_1_bird" prot="public" virt="non-virtual">ru.pliev.birds.Bird</basecompoundref>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classru_1_1pliev_1_1birds_1_1_sparrow_1a2dd6d8fb06cc9337310b458342ac8e62" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>ru.pliev.birds.Sparrow.Sparrow</definition>
+        <argsstring>()</argsstring>
+        <name>Sparrow</name>
+        <qualifiedname>ru.pliev.birds.Sparrow.Sparrow</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/birds/Sparrow.java" line="36" column="12" bodyfile="ru/pliev/birds/Sparrow.java" bodystart="36" bodyend="38"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1birds_1_1_sparrow_1a9669539be1287d3324239eec23e3d3fb" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String ru.pliev.birds.Sparrow.getSound</definition>
+        <argsstring>()</argsstring>
+        <name>getSound</name>
+        <qualifiedname>ru.pliev.birds.Sparrow.getSound</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/birds/Sparrow.java" line="40" column="19" bodyfile="ru/pliev/birds/Sparrow.java" bodystart="40" bodyend="42"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1birds_1_1_sparrow_1a8a782ed8669eb02eb4f95875afe3a57a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ru.pliev.birds.Sparrow.sing</definition>
+        <argsstring>()</argsstring>
+        <name>sing</name>
+        <qualifiedname>ru.pliev.birds.Sparrow.sing</qualifiedname>
+        <reimplements refid="classru_1_1pliev_1_1birds_1_1_bird_1a11efb3def7ceb47705e893debbdf959e">sing</reimplements>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/birds/Sparrow.java" line="45" column="17" bodyfile="ru/pliev/birds/Sparrow.java" bodystart="45" bodyend="47"/>
+      </memberdef>
+      <memberdef kind="function" id="classru_1_1pliev_1_1birds_1_1_sparrow_1a85407713d8658eee777e50e7c3fbf6ef" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String ru.pliev.birds.Sparrow.toString</definition>
+        <argsstring>()</argsstring>
+        <name>toString</name>
+        <qualifiedname>ru.pliev.birds.Sparrow.toString</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/birds/Sparrow.java" line="50" column="19" bodyfile="ru/pliev/birds/Sparrow.java" bodystart="50" bodyend="52"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Воробей. Издаёт звук &quot;чырык&quot;. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>ru.pliev.birds.Sparrow</label>
+        <link refid="classru_1_1pliev_1_1birds_1_1_sparrow"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>ru.pliev.birds.Bird</label>
+        <link refid="classru_1_1pliev_1_1birds_1_1_bird"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>ru.pliev.birds.Singable</label>
+        <link refid="interfaceru_1_1pliev_1_1birds_1_1_singable"/>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>ru.pliev.birds.Sparrow</label>
+        <link refid="classru_1_1pliev_1_1birds_1_1_sparrow"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>ru.pliev.birds.Bird</label>
+        <link refid="classru_1_1pliev_1_1birds_1_1_bird"/>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>ru.pliev.birds.Singable</label>
+        <link refid="interfaceru_1_1pliev_1_1birds_1_1_singable"/>
+      </node>
+    </collaborationgraph>
+    <location file="ru/pliev/birds/Sparrow.java" line="34" column="7" bodyfile="ru/pliev/birds/Sparrow.java" bodystart="34" bodyend="53"/>
+    <listofallmembers>
+      <member refid="classru_1_1pliev_1_1birds_1_1_sparrow_1a9669539be1287d3324239eec23e3d3fb" prot="public" virt="non-virtual"><scope>ru::pliev::birds::Sparrow</scope><name>getSound</name></member>
+      <member refid="classru_1_1pliev_1_1birds_1_1_sparrow_1a8a782ed8669eb02eb4f95875afe3a57a" prot="public" virt="non-virtual"><scope>ru::pliev::birds::Sparrow</scope><name>sing</name></member>
+      <member refid="classru_1_1pliev_1_1birds_1_1_bird_1a690a91665e85fb1c902ffc0746e5951b" prot="protected" virt="non-virtual"><scope>ru::pliev::birds::Sparrow</scope><name>sound</name></member>
+      <member refid="classru_1_1pliev_1_1birds_1_1_sparrow_1a2dd6d8fb06cc9337310b458342ac8e62" prot="public" virt="non-virtual"><scope>ru::pliev::birds::Sparrow</scope><name>Sparrow</name></member>
+      <member refid="classru_1_1pliev_1_1birds_1_1_sparrow_1a85407713d8658eee777e50e7c3fbf6ef" prot="public" virt="non-virtual"><scope>ru::pliev::birds::Sparrow</scope><name>toString</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

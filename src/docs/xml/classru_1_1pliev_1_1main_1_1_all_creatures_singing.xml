@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.16.1" xml:lang="en-US">
+  <compounddef id="classru_1_1pliev_1_1main_1_1_all_creatures_singing" kind="class" language="Java" prot="public">
+    <compoundname>ru::pliev::main::AllCreaturesSinging</compoundname>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classru_1_1pliev_1_1main_1_1_all_creatures_singing_1a0b0eadfccc4fa39d9032ed29b0d794ab" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void ru.pliev.main.AllCreaturesSinging.allCreaturesSinging</definition>
+        <argsstring>(List&lt;? extends Singable &gt; creatures)</argsstring>
+        <name>allCreaturesSinging</name>
+        <qualifiedname>ru.pliev.main.AllCreaturesSinging.allCreaturesSinging</qualifiedname>
+        <param>
+          <type>List&lt;? extends <ref refid="interfaceru_1_1pliev_1_1birds_1_1_singable" kindref="compound">Singable</ref> &gt;</type>
+          <declname>creatures</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="ru/pliev/main/AllCreaturesSinging.java" line="34" column="17" bodyfile="ru/pliev/main/AllCreaturesSinging.java" bodystart="34" bodyend="38"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+<para>Утилитный класс, заставляющий петь всех переданных существ, реализующих интерфейс <computeroutput><ref refid="interfaceru_1_1pliev_1_1birds_1_1_singable" kindref="compound">Singable</ref></computeroutput>. </para>
+    </detaileddescription>
+    <location file="ru/pliev/main/AllCreaturesSinging.java" line="32" column="7" bodyfile="ru/pliev/main/AllCreaturesSinging.java" bodystart="32" bodyend="39"/>
+    <listofallmembers>
+      <member refid="classru_1_1pliev_1_1main_1_1_all_creatures_singing_1a0b0eadfccc4fa39d9032ed29b0d794ab" prot="public" virt="non-virtual"><scope>ru::pliev::main::AllCreaturesSinging</scope><name>allCreaturesSinging</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.16.1" xml:lang="en-US">
+  <compounddef id="_employee_8java" kind="file" language="Java">
+    <compoundname>Employee.java</compoundname>
+    <innerclass refid="classru_1_1pliev_1_1department_and_empoyee_1_1_employee" prot="public">ru::pliev::departmentAndEmpoyee::Employee</innerclass>
+    <innernamespace refid="namespaceru_1_1pliev_1_1department_and_empoyee">ru::pliev::departmentAndEmpoyee</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="ru/pliev/departmentAndEmpoyee/Employee.java"/>
+  </compounddef>
+</doxygen>
